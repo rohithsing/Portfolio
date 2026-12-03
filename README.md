@@ -7,73 +7,72 @@
 >>> model.generate()
 ```
 
-### **[▶ See it live: rohithsing.github.io/Portfolio](https://rohithsing.github.io/Portfolio/)**
+### [rohithsing.github.io/Portfolio](https://rohithsing.github.io/Portfolio/)
 
-Final-year B.Tech CSE (AI & ML) student in Hyderabad · IEEE CCIC 2026 co-author · open to AI/ML, GenAI and data roles
+Final-year B.Tech CSE (AI & ML) student in Hyderabad · co-author, IEEE CCIC 2026 · looking for AI/ML, GenAI and data roles
 
-[Live site](https://rohithsing.github.io/my-portfolio/) · [GitHub](https://github.com/rohithsing) · [LinkedIn](https://linkedin.com/in/rohithsing) · [Résumé](assets/Rohith_Singh_Resume.pdf) · [IEEE paper](https://ieeexplore.ieee.org/document/11486116)
+[GitHub](https://github.com/rohithsing) · [LinkedIn](https://linkedin.com/in/rohithsing) · [Résumé](assets/Rohith_Singh_Resume.pdf) · [IEEE paper](https://ieeexplore.ieee.org/document/11486116)
 
 </div>
 
 ---
 
-Most portfolios are a list of things someone has built. This one lets you **play with them**. Every section borrows an idea from machine learning and turns it into something you can click, drag, or break.
+Each section of the site takes one idea from machine learning and turns it into something you can click, drag or break. The projects come with small working demos instead of screenshots.
 
-## 🌡️ One slider controls the whole site
+## One slider for the whole site
 
-At the top there's a **temperature** slider, like the one that controls how random a language model's output is:
+The header has a temperature slider, the same setting that controls how random a language model's output is.
 
-| Temperature | Mode | What you get |
+| Temperature | Mode | What changes |
 |---|---|---|
-| `0.0` | **formal** | Short and to the point. Recruiter mode. |
-| `0.7` | **balanced** | The default. |
-| `2.0` | **playful** | Jokes, emoji, and a chatbot that asks for chai. |
+| `0.0` | formal | Short, direct copy for recruiters |
+| `0.7` | balanced | The default |
+| `2.0` | playful | Jokes, emoji, and a chatbot that asks for chai |
 
-Moving it rewrites the copy on the page, changes how the "describe me" sampler picks words, sets the voice of the contact chat, and adds noise to the name in the hero.
+The slider rewrites the page copy, changes how the "describe me" sampler picks words, sets the tone of the contact chat and adds noise to the name in the hero.
 
-## 🧭 Tour
+## Sections
 
 | # | Section | ML idea | What you can do |
 |---|---|---|---|
-| 00 | **Hero** | Diffusion | My name is drawn by reverse diffusion, step by step from `t = 1000`. Move your cursor across it to add noise back. |
-| 01 | **model_card** | Next-token sampling | A tiny language model describes me one word at a time. Pick the next word yourself, or press *sample* and let the temperature decide. |
-| 02 | **embed(projects)** | Live inference | Each project comes with a small working toy (see below). |
-| 03 | **loss.backward()** | Backprop | Experience and skills are drawn as a neural network. Hover a skill and its gradient flows back to every project that used it. Scroll, and each role runs forward into its skills. |
-| 04 | **path** | Training run | A timeline of how I got here. |
-| 05 | **Checkpoints** | Saved weights | 14 certificates. Each card takes its issuer's colour on hover and opens in a viewer with the PDF and a verification link. |
-| 06 | **talk** | Chat model | A small scripted assistant asks your name and why you're here, then writes a first message you can edit and send by email or WhatsApp. |
+| 00 | Hero | Diffusion | The name is drawn by reverse diffusion, starting from `t = 1000`. Moving the cursor across it adds noise back |
+| 01 | `model_card` | Next-token sampling | A small language model describes me one word at a time. Pick each next word yourself, or press *sample* and let the temperature choose |
+| 02 | `embed(projects)` | Live inference | Each project has a working demo, listed below |
+| 03 | `loss.backward()` | Backprop | Experience and skills drawn as a neural network. Hover a skill to send its gradient back to every project that used it. Scrolling runs each role forward into its skills |
+| 04 | `path` | Training run | A timeline of how I got here |
+| 05 | Checkpoints | Saved weights | 14 certificates. Each card takes its issuer's colour on hover and opens a viewer with the PDF and a verification link |
+| 06 | `talk` | Chat model | A scripted assistant asks your name and why you're here, then drafts a first message you can edit and send by email or WhatsApp |
 
-## 🧪 Projects with toys you can play with
+## Projects and their demos
 
-| Project | Toy on the site | Result | Links |
+| Project | Demo on the site | Result | Links |
 |---|---|---|---|
-| **Automated Personality Assessment** (XGBoost + SMOTE) | Drag the dots and watch the predicted Big Five type change | **89.54%** accuracy, published on IEEE Xplore | [paper](https://ieeexplore.ieee.org/document/11486116) · [code](https://github.com/rohithsing/personality-assessment-system) |
-| **5G/6G Spectrum Allocation** (Dueling Double DQN) | Park a licensed user on a channel and watch the RL agent avoid it while a fixed scheduler collides | **0.0%** collisions, up to **+40%** throughput | [demo](https://5g-spectrum-simulator.streamlit.app/) · [code](https://github.com/rohithsing/5g-spectrum-simulator) |
-| **X-Ray Enhancement** (modified ESRGAN) | Drag a slider from the low-res input to the GAN output | **34.77 dB** PSNR · **0.926** SSIM | [code](https://github.com/rohithsing/X-Ray-Enhancement) |
-| **Cognify** (LLMs + diffusion) | Pick a topic and a level to get a learning track | Adaptive learning platform | [live](https://cognify.ourspaces.net/) · [code](https://github.com/rohithsing/Cognify) |
-| **Chiron AI** (Groq LLM) | Tap a question to ask the health assistant | Symptom and drug-interaction checker | [live](https://chiron-ai.onrender.com/) · [code](https://github.com/rohithsing/Chiron-AI) |
+| Automated Personality Assessment (XGBoost + SMOTE) | Drag the points and watch the predicted Big Five type change | 89.54% accuracy, published on IEEE Xplore | [paper](https://ieeexplore.ieee.org/document/11486116) · [code](https://github.com/rohithsing/personality-assessment-system) |
+| 5G/6G Spectrum Allocation (Dueling Double DQN) | Put a licensed user on a channel and watch the RL agent avoid it while a fixed scheduler collides | 0.0% collisions, up to 40% more throughput than the fixed scheduler | [demo](https://5g-spectrum-simulator.streamlit.app/) · [code](https://github.com/rohithsing/5g-spectrum-simulator) |
+| X-Ray Enhancement (modified ESRGAN) | Slide between the low-res input and the GAN output | 34.77 dB PSNR, 0.926 SSIM | [code](https://github.com/rohithsing/X-Ray-Enhancement) |
+| Cognify (LLMs + diffusion) | Pick a topic and a level to get a learning track | Adaptive learning platform | [live](https://cognify.ourspaces.net/) · [code](https://github.com/rohithsing/Cognify) |
+| Chiron AI (Groq LLM) | Tap a question to ask the health assistant | Symptom and drug-interaction checker | [live](https://chiron-ai.onrender.com/) · [code](https://github.com/rohithsing/Chiron-AI) |
 
-Press **trace skills ↓** under any project to jump down to the network and watch that project run forward into the skills it used.
+Under each project, *trace skills ↓* scrolls to the network and runs that project forward into the skills it used.
 
-## 🛠️ Built with
+## How it's built
 
-No framework, no build step, no dependencies. Just:
+Plain HTML, CSS and JavaScript, with no framework, build step or dependencies.
 
-- **HTML** in one `index.html`
-- **CSS** in `css/style.css`, with light and dark themes
-- **Vanilla JavaScript** plus `<canvas>` and SVG
-  - `js/app.js` runs the temperature system, the hero diffusion, the sampler, the project toys, the certificate viewer and the chat
-  - `js/network.js` runs the neural-network view of experience and skills; its wires are re-routed from live element positions every frame
-- Fonts: Instrument Serif, Inter Tight and JetBrains Mono
+- `index.html` holds the whole page
+- `css/style.css` has the light and dark themes
+- `js/app.js` runs the temperature system, hero diffusion, sampler, project demos, certificate viewer and chat
+- `js/network.js` draws the experience and skills network, re-routing its wires from live element positions every frame
+- Type is Instrument Serif, Inter Tight and JetBrains Mono
 
-Canvas toys share one animation loop and pause when they scroll off-screen. The site also respects `prefers-reduced-motion`.
+The canvas demos share one animation loop and pause when they scroll out of view. Motion is reduced when `prefers-reduced-motion` is set.
 
-## 📬 Say hi
+## Contact
 
-The quickest way is the chat at the bottom of the [live site](https://rohithsing.github.io/my-portfolio/#talk). It writes the first message for you.
+The chat at the bottom of the [site](https://rohithsing.github.io/Portfolio/#talk) drafts the first message for you.
 
 <div align="center">
 
-<sub>Trained on real, messy data. Fine-tuned with chai. ☕</sub>
+<sub>Trained on real, messy data. Fine-tuned with chai</sub>
 
 </div>
